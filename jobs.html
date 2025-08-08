@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toutes les offres</title>
+  <link rel="icon" type="image/png" href="img/logo-wow.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            customBlue: '#2563EB'
+          },
+          backgroundImage: {
+            starry: "url('img/starrynight.jpg')"
+          },
+          animation: {
+            fade: 'fadeIn 0.8s ease-out forwards'
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(10px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-[#f3f4f6] text-gray-800 flex flex-col min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-black text-white py-4">
+    <div class="container mx-auto flex justify-between items-center px-4">
+      <a href="index.html">
+        <img src="img/logo-wow.png" alt="Logo" class="w-10 h-10" />
+      </a>
+      <ul class="flex space-x-8 items-center text-white text-base ml-auto">
+        <li class="relative group">
+          <a href="jobs.html">
+          <div id="jobs-trigger" class="cursor-pointer flex items-center font-semibold text-base hover:text-blue-400 transition">
+            Jobs
+            <svg class="ml-1 w-4 h-4 text-white group-hover:text-blue-400 transition" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </div>
+          </a>
+          <ul id="jobs-dropdown" class="absolute right-0 mt-2 invisible opacity-0 bg-black bg-opacity-95 text-white rounded-lg shadow-lg w-56 text-center z-50 transition-opacity duration-300">
+            <li><a href="#" class="filter-button block py-2 hover:bg-blue-700 rounded" data-lang="EN">Anglais</a></li>
+            <li><a href="#" class="filter-button block py-2 hover:bg-blue-700 rounded" data-lang="NL">Néerlandais</a></li>
+            <li><a href="#" class="filter-button block py-2 hover:bg-blue-700 rounded" data-lang="FR">Français</a></li>
+            <li><a href="#" class="filter-button block py-2 hover:bg-blue-700 rounded" data-lang="SE">Suédois</a></li>
+            <li><a href="#" class="filter-button block py-2 hover:bg-blue-700 rounded" data-lang="NO">Norvégien</a></li>
+            <li><a href="#" class="filter-button block py-2 hover:bg-blue-700 rounded" data-lang="DK">Danois</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html" class="hover:text-blue-400 transition">About</a></li>
+        <li><a href="contact.html" class="hover:text-blue-400 transition">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero section simple, responsive, animé -->
+  <section class="bg-starry bg-cover bg-center text-white text-center py-32 px-4">
+    <div class="bg-black bg-opacity-70 rounded-lg shadow-lg inline-block px-8 py-8 max-w-2xl w-full mx-auto animate-fade">
+      <h1 class="text-3xl md:text-5xl font-bold text-center w-full">All Job Offers</h1>
+    </div>
+  </section>
+
+  <!-- Sections par langue -->
+  <section id="EN" class="lang-section px-4 py-8 bg-gray-100">
+    <h2 class="text-3xl font-bold text-black text-center mb-8 animate-fade">English Chat Moderators Wanted</h2>
+    <div id="EN-jobs" class="flex justify-center flex-wrap gap-8"></div>
+  </section>
+  <section id="NL" class="lang-section px-4 py-8 bg-gray-100">
+    <h2 class="text-3xl font-bold text-black text-center mb-8 animate-fade">Dutch Chat Moderators Wanted</h2>
+    <div id="NL-jobs" class="flex justify-center flex-wrap gap-8"></div>
+  </section>
+  <section id="FR" class="lang-section px-4 py-8 bg-gray-100">
+    <h2 class="text-3xl font-bold text-black text-center mb-8 animate-fade">French Chat Moderators Wanted</h2>
+    <div id="FR-jobs" class="flex justify-center flex-wrap gap-8"></div>
+  </section>
+  <section id="SE" class="lang-section px-4 py-8 bg-gray-100">
+    <h2 class="text-3xl font-bold text-black text-center mb-8 animate-fade">Swedish Chat Moderators Wanted</h2>
+    <div id="SE-jobs" class="flex justify-center flex-wrap gap-8"></div>
+  </section>
+  <section id="NO" class="lang-section px-4 py-8 bg-gray-100">
+    <h2 class="text-3xl font-bold text-black text-center mb-8 animate-fade">Norwegian Chat Moderators Wanted</h2>
+    <div id="NO-jobs" class="flex justify-center flex-wrap gap-8"></div>
+  </section>
+  <section id="DK" class="lang-section px-4 py-8 bg-gray-100">
+    <h2 class="text-3xl font-bold text-black text-center mb-8 animate-fade">Danish Chat Moderators Wanted</h2>
+    <div id="DK-jobs" class="flex justify-center flex-wrap gap-8"></div>
+  </section>
+
+  <footer class="bg-black text-white py-6 mt-auto">
+    <div class="container mx-auto text-center text-sm opacity-80">
+      © 2019 – <span id="footer-date"></span> World Online Work. All rights reserved.
+    </div>
+    <script>
+      document.getElementById('footer-date').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+  <script src="js/alljobsloader.js"></script>
+  <script src="js/lang-filter.js"></script>
+</body>
+</html>

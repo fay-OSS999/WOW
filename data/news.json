@@ -1,0 +1,21 @@
+[
+  {
+    "title": "System Update - July 2025",
+    "description": "We have improved platform performance and stability. Full changelog available now.",
+    "image": "img/img-update.jpg",
+    "url": "https://worldonlinework.net/news/system-update"
+  },
+  {
+    "title": "New Country Added: Portugal",
+    "description": "We’re now hiring operators in Portugal. Apply today!",
+    "image": "img/news2.jpg",
+    "url": "https://worldonlinework.net/news/portugal"
+  },
+  {
+    "title": "Mobile Platform Launched",
+    "description": "Chat from anywhere! Try our brand-new mobile web version.",
+    "image": "img/news3.jpg",
+    "url": "https://worldonlinework.net/news/mobile"
+  }
+  
+]
